@@ -1,6 +1,6 @@
 Welcome to the jvectormap wiki!
 
-# Converter Up & Running on Windows 10
+# Converter Up & Running on Windows 10 (x64)
 * Install Python 2.7. This is the most widely used version, tons of plugins, wikis, forums.-
 
 [https://www.python.org/downloads/](https://www.python.org/downloads/)

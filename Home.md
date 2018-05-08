@@ -21,7 +21,7 @@ Python's Library: [https://www.lfd.uci.edu/~gohlke/pythonlibs](https://www.lfd.u
     > pip.exe install numpy-1.14.3+mkl-cp27-cp27m-win_amd64.whl
 * Download & Install **Shapely**
     > pip.exe install Shapely-1.6.4.post1-cp27-cp27m-win_amd64.whl
-* Download & Install **booleano**
+* Install **booleano**
     > easy_install booleano
 
 * Change processor.py - Line 13
